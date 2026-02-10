@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/expense-tracker/static/css/main.32aa0999.css",
+    "main.js": "/expense-tracker/static/js/main.2a22f2d0.js",
+    "index.html": "/expense-tracker/index.html",
+    "main.32aa0999.css.map": "/expense-tracker/static/css/main.32aa0999.css.map",
+    "main.2a22f2d0.js.map": "/expense-tracker/static/js/main.2a22f2d0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.32aa0999.css",
+    "static/js/main.2a22f2d0.js"
+  ]
+}
